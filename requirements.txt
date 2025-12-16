@@ -1,0 +1,6 @@
+echo skyfield> requirements.txt
+echo numpy>> requirements.txt
+echo pandas>> requirements.txt
+echo streamlit>> requirements.txt
+echo plotly>> requirements.txt
+echo requests>> requirements.txt
